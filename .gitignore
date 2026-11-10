@@ -1,2 +1,48 @@
-# Practice results 
+# Practice results
 practice_assessment_results.md
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Test and coverage output
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytestdebug.log
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging output
+build/
+dist/
+*.egg-info/
+
+# AWS SAM build and package output
+.aws-sam/
+packaged.yaml
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+
+# Editor-specific files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -89,10 +89,10 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 
 **AWS Skill Builder searches:** *AWS Lambda*, *AWS Lambda foundations*, *AWS Lambda permissions*, *serverless testing*, *Amazon CloudWatch Logs*.
 
-- [ ] Understand serverless, runtimes, handlers, event/context objects, and synchronous vs. asynchronous invocations.
+- [X] Understand serverless, runtimes, handlers, event/context objects, and synchronous vs. asynchronous invocations.
 - [ ] Learn Lambda execution roles, resource-based permissions, environment variables, memory, timeout, and deployment packages.
 - [ ] Learn how CloudWatch logs work; deliberately trigger a handled error and diagnose it.
-- [ ] Practice Python Lambda unit tests locally with `pytest` and mocked AWS SDK dependencies.
+- [X] Practice Python Lambda unit tests locally with `pytest` and mocked AWS SDK dependencies.
 - [ ] **Lab:** Make a Lambda function that validates an input JSON payload, returns clear success/error responses, and logs useful debugging information.
 - [ ] **Lab:** Test valid, missing, and malformed input events; document expected vs. actual results.
 - [ ] Study AWS SDK for Python (Boto3) basics and credential/permission handling inside Lambda.
