@@ -53,8 +53,8 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 | Week | Dates | Focus | Done |
 | --- | --- | --- | --- |
 | 1 | Oct 27–Nov 1 | Essential AWS foundations + first Lambda | 🟩 |
-| 2 | Nov 2–8 | Lambda deep dive: IAM, events, testing, logging | 🟨 |
-| 3 | Nov 9–15 | API Gateway + Lambda deployment and integration tests | ⬜ |
+| 2 | Nov 2–8 | Lambda deep dive: IAM, events, testing, logging | 🟩 |
+| 3 | Nov 9–15 | API Gateway + Lambda deployment and integration tests | 🟨 |
 | 4 | Nov 16–22 | DynamoDB and data access | ⬜ |
 | 5 | Nov 23–29 | Integration, events & asynchronous workflows | ⬜ |
 | 6 | Nov 30–Dec 6 | Application security | ⬜ |
@@ -91,13 +91,13 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 
 - [X] Understand serverless, runtimes, handlers, event/context objects, and synchronous vs. asynchronous invocations.
 - [X] Learn Lambda execution roles, resource-based permissions, environment variables, memory, timeout, and deployment packages.
-- [ ] Learn how CloudWatch logs work; deliberately trigger a handled error and diagnose it.
+- [X] Learn how CloudWatch logs work; deliberately trigger a handled error and diagnose it.
 - [X] Practice Python Lambda unit tests locally with `pytest` and mocked AWS SDK dependencies.
-- [ ] **Lab:** Make a Lambda function that validates an input JSON payload, returns clear success/error responses, and logs useful debugging information.
-- [ ] **Lab:** Test valid, missing, and malformed input events; document expected vs. actual results.
-- [ ] Study AWS SDK for Python (Boto3) basics and credential/permission handling inside Lambda.
-- [ ] Read about concurrency, throttling, retries, idempotency, cold starts, versions, and aliases; explain them in plain language.
-- [ ] Commit `notes/03-lambda-deep-dive.md` and tests in `labs/lambda-basics/`.
+- [X] **Lab:** Make a Lambda function that validates an input JSON payload, returns clear success/error responses, and logs useful debugging information.
+- [X] **Lab:** Test valid, missing, and malformed input events; document expected vs. actual results.
+- [X] Study AWS SDK for Python (Boto3) basics and credential/permission handling inside Lambda.
+- [X] Read about concurrency, throttling, retries, idempotency, cold starts, versions, and aliases; explain them in plain language.
+- [X] Commit `notes/03-lambda-deep-dive.md` and tests in `labs/lambda-basics/`.
 
 **Week 2 checkpoint:** Explain handler vs. runtime, invocation types, execution role vs. permission to invoke, local unit testing vs. tests in AWS, and what happens if a Lambda invocation fails.
 
