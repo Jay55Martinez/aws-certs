@@ -106,7 +106,7 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 **AWS Skill Builder searches:** *Amazon API Gateway*, *AWS SAM*, *AWS Lambda testing*, *serverless applications*, *AWS CodeBuild*.
 
 - [X] Learn API Gateway HTTP endpoints, routes, integrations, authorization, throttling, and stages.
-- [ ] **Lab:** Expose a Lambda function via API Gateway; send requests with `curl` or Postman.
+- [X] **Lab:** Expose a Lambda function via API Gateway; send requests with `curl` or Postman.
 - [ ] **Lab:** Run integration tests against the deployed API; compare with local unit tests and investigate an IAM or validation error.
 - [ ] Learn environment isolation: separate test/staging resources, Lambda versions and aliases, and what aliases **do not** isolate.
 - [ ] Deploy the API reproducibly with AWS SAM or CloudFormation; avoid relying only on console clicks.
