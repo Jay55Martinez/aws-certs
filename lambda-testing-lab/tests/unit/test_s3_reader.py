@@ -12,11 +12,7 @@ import src.s3_reader as s3_reader
 def mock_s3(monkeypatch):
     fake_client = MagicMock()
 
-    monkeypatch.setattr(
-        s3_reader.boto3,
-        "client",
-        lambda service: fake_client
-    )
+    monkeypatch.setattr(s3_reader, "s3", fake_client)
 
     return fake_client
 
@@ -27,9 +23,9 @@ def test_read_s3_file_success(mock_s3):
     }
 
     event = {
-        "bucket": "my-study-bucket",
-        "key": "hello.txt"
-    }
+  "version": "2.0",
+  "body": "{\"bucket\":\"my-study-bucket\",\"key\":\"hello.txt\"}"
+}
 
     result = s3_reader.lambda_handler(event, None)
 
@@ -43,7 +39,10 @@ def test_read_s3_file_success(mock_s3):
 
 
 def test_missing_input(mock_s3):
-    event = {"bucket": "my-study-bucket"}
+    event = {
+  "version": "2.0",
+  "body": "{\"bucket\":\"my-study-bucket\"}"
+}
 
     result = s3_reader.lambda_handler(event, None)
 
@@ -63,8 +62,8 @@ def test_s3_file_not_found(mock_s3):
     )
 
     event = {
-        "bucket": "my-study-bucket",
-        "key": "missing.txt"
+        "version": "2.0",
+        "body": "{\"bucket\":\"my-study-bucket\",\"key\":\"missing.txt\"}"
     }
 
     result = s3_reader.lambda_handler(event, None)
@@ -84,8 +83,8 @@ def test_s3_permission_error(mock_s3):
     )
 
     event = {
-        "bucket": "my-study-bucket",
-        "key": "restricted.txt"
+        "version": "2.0",
+        "body": "{\"bucket\":\"my-study-bucket\",\"key\":\"restricted.txt\"}"
     }
 
     result = s3_reader.lambda_handler(event, None)
