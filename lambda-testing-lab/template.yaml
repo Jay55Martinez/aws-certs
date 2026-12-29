@@ -1,0 +1,50 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: S3 Reader API Lambda Lab
+
+Parameters:
+  BucketName:
+    Type: String
+    Description: Name of the existing S3 bucket
+    Default: my-first-bucket-135626977838
+
+Resources:
+  HelloS3Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: '$default'
+      Auth:
+        EnableIamAuthorizer: true
+        DefaultAuthorizer: AWS_IAM
+
+  HelloS3Function:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: s3_reader.lambda_handler
+      Runtime: python3.14
+      Architectures:
+        - x86_64
+      MemorySize: 128
+      Timeout: 5
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: s3:GetObject
+              Resource: !Sub 'arn:${AWS::Partition}:s3:::${BucketName}/*'
+            - Effect: Allow
+              Action: s3:ListBucket
+              Resource: !Sub 'arn:${AWS::Partition}:s3:::${BucketName}'
+      Events:
+        HelloS3Endpoint:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HelloS3Api
+            Path: /read
+            Method: POST
+            PayloadFormatVersion: '2.0'
+
+Outputs:
+  ApiUrl:
+    Description: S3 Reader API endpoint
+    Value: !Sub 'https://${HelloS3Api}.execute-api.${AWS::Region}.${AWS::URLSuffix}/read'
