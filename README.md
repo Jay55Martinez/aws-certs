@@ -119,7 +119,7 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 
 **Skill Builder searches:** *Amazon DynamoDB*, *DynamoDB developer*, *Amazon RDS basics*.
 
-- [ ] Learn partition/sort keys, access patterns, Query vs. Scan, GSIs/LSIs.
+- [X] Learn partition/sort keys, access patterns, Query vs. Scan, GSIs/LSIs.
 - [ ] Study conditional writes, TTL, consistency, streams, capacity modes, and transactions.
 - [ ] Compare DynamoDB vs. RDS for common use cases.
 - [ ] **Lab:** Add DynamoDB CRUD to the serverless API; test a conditional update.
