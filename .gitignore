@@ -49,3 +49,4 @@ Desktop.ini
 
 lambda-testing-lab/event.json
 lambda-testing-lab/response.json
+lambda-testing-lab/read-s3.json

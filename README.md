@@ -109,9 +109,9 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 - [X] **Lab:** Expose a Lambda function via API Gateway; send requests with `curl` or Postman.
 - [X] **Lab:** Run integration tests against the deployed API; compare with local unit tests and investigate an IAM or validation error.
 - [X] Learn environment isolation: separate test/staging resources, Lambda versions and aliases, and what aliases **do not** isolate.
-- [ ] Deploy the API reproducibly with AWS SAM or CloudFormation; avoid relying only on console clicks.
-- [ ] Review safe deployment patterns, validation before release, and CloudWatch logs for troubleshooting.
-- [ ] Commit API, test code, deployment definition, and `notes/04-api-gateway-testing.md`.
+- [X] Deploy the API reproducibly with AWS SAM or CloudFormation; avoid relying only on console clicks.
+- [X] Review safe deployment patterns, validation before release, and CloudWatch logs for troubleshooting.
+- [X] Commit API, test code, deployment definition, and `notes/04-api-gateway-testing.md`.
 
 **Week 3 checkpoint:** Demonstrate an HTTP request → API Gateway → Lambda → response, and explain how to test and deploy changes safely.
 
@@ -119,7 +119,7 @@ Source: [AWS certification update for DVA-C03](https://aws.amazon.com/blogs/trai
 
 **Skill Builder searches:** *Amazon DynamoDB*, *DynamoDB developer*, *Amazon RDS basics*.
 
-- [ ] Learn partition/sort keys, access patterns, Query vs. Scan, GSIs/LSIs.
+- [X] Learn partition/sort keys, access patterns, Query vs. Scan, GSIs/LSIs.
 - [ ] Study conditional writes, TTL, consistency, streams, capacity modes, and transactions.
 - [ ] Compare DynamoDB vs. RDS for common use cases.
 - [ ] **Lab:** Add DynamoDB CRUD to the serverless API; test a conditional update.
